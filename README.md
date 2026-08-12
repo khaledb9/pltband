@@ -215,4 +215,4 @@ BUBBLE_MARKER_MAX_SIZE = 10.0
 
 ## License
 
-MIT (or your preferred license — update this section before publishing).
+Wish me well :)
