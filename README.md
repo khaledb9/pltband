@@ -88,7 +88,7 @@ pip install numpy matplotlib SciencePlots
 ## Installation
 
 ```bash
-git clone https://github.com/<your-username>/plt_band.git
+git clone https://github.com/khaledb9/plt_band.git
 cd plt_band
 python3 plt_band.py -h
 ```
